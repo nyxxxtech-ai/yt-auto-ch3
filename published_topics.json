@@ -1,6 +1,5 @@
 {
   "topics": [
-    "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "Why Roman field commanders laced standard-issue tent leather with caustic lime to instantly blind enemy nocturnal infiltrators slicing through canvas.",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "How the late Western Roman army's tactical shift from heavy mail shirts to unarmored wool tunics inadvertently accelerated border defense collapses.",
@@ -89,9 +88,10 @@
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
+    "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil"
   ],
-  "subcluster_idx": 0,
+  "subcluster_idx": 1,
   "fallback_idx": 14,
-  "call_count": 393
+  "call_count": 394
 }
