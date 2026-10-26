@@ -1,6 +1,5 @@
 {
   "topics": [
-    "How ancient Roman legionary blacksmiths intentionally forged gladius sword tips with microscopic stress-fractures to snap inside enemy breastplates.",
     "How Hellenistic naval engineers weaponized bronze siphon cylinders filled with compressed air and sulfur to launch sub-surface underwater flame torpedoes.",
     "How the Assyrian Empire's catastrophic administrative centralization left their frontier outposts completely defenseless against sudden nomadic chariot ambushes.",
     "Why medieval crusader castle architects built deceptive spiral staircases winding clockwise specifically to trap and slaughter right-handed invading swordsmen.",
@@ -89,9 +88,10 @@
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
+    "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil"
   ],
-  "subcluster_idx": 1,
+  "subcluster_idx": 2,
   "fallback_idx": 14,
-  "call_count": 404
+  "call_count": 405
 }
