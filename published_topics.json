@@ -1,7 +1,6 @@
 {
   "topics": [
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
-    "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Hussite War Wagons: The mobile medieval fortified rolling fortresses that neutralized heavy knight charges",
     "The Hussite War Wagons: The mobile medieval fortified rolling fortresses that neutralized heavy knight charges",
     "How Roman artillerymen used wet vinegar to rapidly cool and shrink glowing bronze catapult springs for instant tension adjustments.",
@@ -89,9 +88,10 @@
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
+    "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil",
     "The Roman Onager: The single-arm torsion siege engine named after the wild donkey for its violent recoil"
   ],
-  "subcluster_idx": 1,
+  "subcluster_idx": 2,
   "fallback_idx": 14,
-  "call_count": 409
+  "call_count": 410
 }
