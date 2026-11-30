@@ -103,11 +103,11 @@ CHANNEL_BOUNDARY = {
     "name": "Channel 3: History & Warfare Tactics",
     "niche_description": "Ancient siege weapons, mechanical warfare engineering, Roman military doctrines, battlefield tactics and unit formations, catastrophic empire collapses, and declassified ancient wartime strategies.",
     "allowed_subclusters": [
-        "ancient siege weapons, torsion catapults, and mechanical warfare",
-        "roman military tactics, legion formations, and battlefield discipline",
-        "ancient battle engineering, trench fortifications, and naval siphons",
-        "catastrophic empire collapses, tactical blunders, and decisive ambushes",
-        "declassified ancient warfare strategies, historical espionage, and secret fortresses"
+        "ancient fortresses and siege sites you can still see: Masada, Hadrian's Wall, Great Wall, Constantinople's walls and Krak des Chevaliers",
+        "real surviving weapons and armor in museums and reconstructions: trebuchets, ballistas, Greek fire siphons, Roman gladius and lorica",
+        "legendary battles on their real terrain: Thermopylae pass, Cannae, Agincourt mud, Teutoburg forest and their reenactments",
+        "20th-century tactical engineering on archival film: WWI trench systems, dazzle camouflage ships, D-Day Mulberry harbours and decoy armies",
+        "lost cities, sunken fleets and archaeological discoveries filmed today: Pompeii, Mary Rose, Vasa warship, terracotta army"
     ],
     "strict_negative_constraints": [
         "NO space science, astronomy, cosmos, stars, astrophysics, NASA, galaxies, or dark energy.",
